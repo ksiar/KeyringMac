@@ -3,64 +3,99 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Keyring is a native Mac vault for passwords, verification codes, and password reminders.">
-  <meta name="theme-color" content="#f8f6f0">
-  <title>Keyring — Your password vault for Mac</title>
+  <meta name="description" content="Download Keyring for Mac. Keep passwords, verification codes, and update reminders in one vault.">
+  <meta name="theme-color" content="#11121b">
+  <title>Keyring — Download for Mac</title>
   <link rel="canonical" href="https://ksiar.github.io/KeyringMac/">
+  <link rel="alternate" hreflang="en" href="https://ksiar.github.io/KeyringMac/">
+  <link rel="alternate" hreflang="uk" href="https://ksiar.github.io/KeyringMac/uk/">
   <link rel="icon" type="image/png" href="assets/keyring.png">
-  <script src="theme.js"></script>
-  <script src="gallery.js" defer></script>
-  <link rel="stylesheet" href="styles.css?v=screenshots">
+  <script src="theme.js?v=vilno"></script>
+  <link rel="stylesheet" href="styles.css?v=vilno">
 </head>
 <body>
   <header class="masthead shell">
-    <a class="brand" href="./">
-      <img src="assets/keyring.png" alt="" width="44" height="44">
+    <a class="wordmark" href="./">
+      <img src="assets/keyring.png" alt="" width="34" height="34">
       Keyring
     </a>
-    <button type="button" class="theme-switch" id="theme-switch" hidden>Dark mode</button>
+    <nav class="section-nav" aria-label="Navigation">
+      <a href="#screenshots">Screenshots</a>
+      <a href="#install">Install</a>
+    </nav>
+    <div class="preferences">
+      <nav class="language" aria-label="Language">
+        <a href="./" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a>
+        <a href="uk/" hreflang="uk" lang="uk" aria-label="Українська">UA</a>
+      </nav>
+      <button class="theme-switch" type="button" aria-label="Light theme" aria-pressed="false" hidden>
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </div>
   </header>
 
-  <main class="shell">
-    <section class="hero" aria-labelledby="headline">
-      <div>
-        <h1 id="headline">Your passwords.<br><em>In your hands.</em></h1>
-        <p class="lead">Passwords, verification codes, and reminders for Mac.</p>
+  <main>
+    <section class="hero shell" aria-labelledby="headline">
+      <div class="intro">
+        <h1 id="headline">Your passwords. <span>In your hands.</span></h1>
+        <p class="lead">Keep passwords and verification codes in one place. Set a reminder when it’s time to change a password.</p>
+        <div class="hero-actions">
+          <a class="download" href="https://github.com/ksiar/KeyringMac/releases/download/v1.0.0-preview/Keyring-universal.dmg" aria-describedby="requirements release-status"><span>Download preview for Mac</span></a>
+          <a class="support" href="https://ko-fi.com/omnixv">Support Keyring</a>
+        </div>
+        <p class="requirements" id="requirements">Apple silicon and Intel · macOS 14 or later · .dmg</p>
       </div>
-      <div class="acquire">
-        <a class="download-button" href="https://github.com/ksiar/KeyringMac/releases/download/v1.0.0-preview/Keyring-universal.dmg" aria-describedby="compatibility release-status">Download preview for Mac</a>
-        <p class="download-note" id="compatibility">macOS 14+ · Apple silicon and Intel</p>
-        <p class="download-note" id="release-status">Unnotarized preview. macOS may block it.</p>
+      <figure class="hero-shot" aria-describedby="sample-data">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <a class="screenshot" href="assets/vault.jpg">
+          <img src="assets/vault.jpg" width="1600" height="1072" alt="Keyring vault with a demo GitHub account, a hidden password, and a reminder due today" fetchpriority="high">
+        </a>
+      </figure>
+    </section>
+
+    <section class="gallery shell" id="screenshots" aria-labelledby="screenshots-title">
+      <div class="section-heading">
+        <h2 id="screenshots-title">Screenshots</h2>
+        <p id="sample-data">Keyring screenshots with demo data</p>
+      </div>
+      <div class="gallery-grid">
+        <figure>
+          <a class="screenshot" href="assets/reminders.jpg">
+            <img src="assets/reminders.jpg" width="1600" height="1072" alt="Reminders grouped under Overdue, Today, and Scheduled" loading="lazy">
+          </a>
+          <figcaption>
+            <h3>Reminders</h3>
+            <p>See which passwords are due for an update.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <a class="screenshot dialog-shot" href="assets/update.jpg">
+            <img src="assets/update.jpg" width="950" height="610" alt="The password update dialog with options to copy the current password, generate a new one, and open the website" loading="lazy">
+          </a>
+          <figcaption>
+            <h3>Update a password</h3>
+            <p>Generate a new password and save it after changing it on the website.</p>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="showcase" aria-label="Keyring screenshots" data-gallery>
-      <div class="gallery-tabs" role="tablist" aria-label="Screenshots" hidden>
-        <button type="button" role="tab" id="tab-vault" aria-selected="true" aria-controls="shot-vault">Vault</button>
-        <button type="button" role="tab" id="tab-reminders" aria-selected="false" aria-controls="shot-reminders" tabindex="-1">Reminders</button>
-        <button type="button" role="tab" id="tab-update" aria-selected="false" aria-controls="shot-update" tabindex="-1">Update password</button>
-      </div>
-      <figure class="shot" role="tabpanel" id="shot-vault" aria-labelledby="tab-vault">
-        <a href="assets/vault.jpg" target="_blank" rel="noopener" aria-label="View full-size Vault screenshot">
-          <img src="assets/vault.jpg" width="1600" height="1072" alt="The Keyring demo vault with the GitHub account open, a hidden password, and a reminder due today." fetchpriority="high">
-        </a>
-      </figure>
-      <figure class="shot" role="tabpanel" id="shot-reminders" aria-labelledby="tab-reminders" hidden>
-        <a href="assets/reminders.jpg" target="_blank" rel="noopener" aria-label="View full-size Reminders screenshot">
-          <img src="assets/reminders.jpg" width="1600" height="1072" alt="The Reminders view grouping demo accounts under Overdue, Today, and Scheduled." loading="lazy">
-        </a>
-      </figure>
-      <figure class="shot shot-dialog" role="tabpanel" id="shot-update" aria-labelledby="tab-update" hidden>
-        <a href="assets/update.jpg" target="_blank" rel="noopener" aria-label="View full-size Update password screenshot">
-          <img src="assets/update.jpg" width="950" height="610" alt="Keyring's password update dialog with options to copy the current password, generate a new one, and open the service website." loading="lazy">
-        </a>
-      </figure>
-      <p class="sample-note">Keyring for Mac · Demo data</p>
+    <section class="install shell" id="install" aria-labelledby="install-title">
+      <h2 id="install-title">Install Keyring</h2>
+      <ol class="steps" role="list">
+        <li><div><h3>Open the disk image</h3><p>Double-click <strong>Keyring-universal.dmg</strong>.</p></div></li>
+        <li><div><h3>Move Keyring to Applications</h3><p>Drag Keyring into <strong>Applications</strong>.</p></div></li>
+        <li><div><h3>Open Keyring from Finder</h3><p id="release-status">Unnotarized preview. macOS may block it.</p></div></li>
+      </ol>
     </section>
   </main>
 
   <footer class="footer shell">
-    <a href="https://github.com/ksiar/KeyringMac/releases">Release notes</a>
+    <a class="wordmark" href="./">
+      <img src="assets/keyring.png" alt="" width="30" height="30">
+      Keyring
+    </a>
+    <a class="release-notes" href="https://github.com/ksiar/KeyringMac/releases">Release notes</a>
   </footer>
 </body>
 </html>

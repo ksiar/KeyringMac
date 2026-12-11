@@ -1,44 +1,33 @@
 (() => {
   const root = document.documentElement;
-  const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
-  const storageKey = "keyring-color-theme";
+  const storageKey = 'keyring-color-theme';
   const themeColor = document.querySelector('meta[name="theme-color"]');
-  let choice;
-  let toggle;
+
+  function applyTheme(theme) {
+    root.dataset.theme = theme;
+    themeColor.content = theme === 'light' ? '#f5f6fc' : '#11121b';
+  }
 
   try {
-    const stored = localStorage.getItem(storageKey);
-    if (stored === "dark" || stored === "light") choice = stored;
+    applyTheme(localStorage.getItem(storageKey) === 'light' ? 'light' : 'dark');
   } catch {
-    // Theme controls still work if storage is unavailable.
+    applyTheme('dark');
   }
 
-  function applyTheme() {
-    const theme = choice ?? (systemTheme.matches ? "dark" : "light");
-    const next = theme === "dark" ? "light" : "dark";
-    root.dataset.theme = theme;
-    themeColor.content = theme === "dark" ? "#111624" : "#f8f6f0";
-    if (toggle) {
-      toggle.textContent = next === "dark" ? "Dark mode" : "Light mode";
-      toggle.setAttribute("aria-label", `Switch to ${next} mode`);
-    }
-  }
+  document.addEventListener('DOMContentLoaded', () => {
+    const button = document.querySelector('.theme-switch');
+    button.setAttribute('aria-pressed', String(root.dataset.theme === 'light'));
+    button.hidden = false;
 
-  applyTheme();
-  systemTheme.addEventListener("change", applyTheme);
-
-  document.addEventListener("DOMContentLoaded", () => {
-    toggle = document.getElementById("theme-switch");
-    applyTheme();
-    toggle.hidden = false;
-    toggle.addEventListener("click", () => {
-      choice = root.dataset.theme === "dark" ? "light" : "dark";
+    button.addEventListener('click', () => {
+      const next = root.dataset.theme === 'light' ? 'dark' : 'light';
+      applyTheme(next);
+      button.setAttribute('aria-pressed', String(next === 'light'));
       try {
-        localStorage.setItem(storageKey, choice);
+        localStorage.setItem(storageKey, next);
       } catch {
         // Keep the choice for this page when storage is unavailable.
       }
-      applyTheme();
     });
   });
 })();
