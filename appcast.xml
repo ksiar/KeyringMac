@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Keyring for Mac</title>
+    <link>https://ksiar.github.io/KeyringMac/</link>
+    <item>
+      <title>Keyring 1.1.0</title>
+      <pubDate>Fri, 11 Dec 2026 15:47:16 GMT</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ksiar/KeyringMac/releases/download/v1.1.0-preview/Keyring-universal.dmg" type="application/octet-stream" length="3361030" sparkle:edSignature="sG8kAhINCpRalE0cgl+/SyNyGGuk//A8AK6tG8E6LPGPkDZIjRhPvCKJjLnuLZZK8lW9LfUdZ+F4llBEyRLDCw=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: ZmtgohPcLVF+bZTQdnJIIOwfVLAnMczxjX7fUTJPCSetxzcdampi8aQU1CZ8DMuDYicK1iyibB6rbyQYs3FoBQ==
+length: 1082
+-->
