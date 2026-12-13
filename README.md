@@ -2,7 +2,7 @@
 
 Keyring keeps passwords, verification codes, and password reminders in one vault.
 
-[Keyring website](https://ksiar.github.io/KeyringMac/) · [Українською](https://ksiar.github.io/KeyringMac/uk/) · [Download for Mac](https://github.com/ksiar/KeyringMac/releases/download/v1.1.1-preview/Keyring-universal.dmg) · [Release notes](https://github.com/ksiar/KeyringMac/releases)
+[Keyring website](https://ksiar.github.io/KeyringMac/) · [Українською](https://ksiar.github.io/KeyringMac/uk/) · [Download for Mac](https://github.com/ksiar/KeyringMac/releases/download/v1.1.2-preview/Keyring-universal.dmg) · [Release notes](https://github.com/ksiar/KeyringMac/releases)
 
 Requires macOS 14 or later and supports Apple silicon and Intel Macs. Open the downloaded disk image, drag Keyring into **Applications**, and launch it from Finder.
 

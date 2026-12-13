@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Keyring for Mac</title>
     <link>https://ksiar.github.io/KeyringMac/</link>
     <item>
-      <title>Keyring 1.1.1</title>
-      <pubDate>Sun, 13 Dec 2026 18:42:45 GMT</pubDate>
-      <sparkle:version>3</sparkle:version>
-      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <title>Keyring 1.1.2</title>
+      <pubDate>Sun, 13 Dec 2026 18:50:05 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/ksiar/KeyringMac/releases/download/v1.1.1-preview/Keyring-universal.dmg" type="application/octet-stream" length="3440185" sparkle:edSignature="isn2BvNPKVcIYx9ZSEputY2XWSiEcbMFROEsv3d3s3fLm2mnr+1JAdOm6rq937DaGSHVuoyyKZ0DJWbDpX4dBg=="></enclosure>
+      <enclosure url="https://github.com/ksiar/KeyringMac/releases/download/v1.1.2-preview/Keyring-universal.dmg" type="application/octet-stream" length="3441646" sparkle:edSignature="C8t/WFcEeCOBUzWSzKMf6gbf/OW7MtyNqrDW18AGxmsu2spVvgCwKe8yTVqWIJ05NCwapX/5HHlL8rYaYALoCw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: r0KYNuZdhDhxA7/q/w9DXVwX7Hdl1q5m8aQY/ehFJPW7oAwOa9p5zGFK9mJqiKyeGgS4jaEqljAH+g6l22soBA==
+edSignature: +U/n6qxvQzJP0adEaa3rsKGnBX8lQ9oja8ws37g+acfaicCiTJre4azg1p4+3gHgS5aq4EI3l0dWMQgN7F5pCw==
 length: 1082
 -->
